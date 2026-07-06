@@ -1,0 +1,10 @@
+
+work/
+.nextflow/
+.nextflow.log*
+*.log
+
+results/
+test_results/
+__pycache__/
+*.pyc

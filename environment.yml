@@ -1,0 +1,11 @@
+name: orthofinder-nf
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python>=3.9
+  - nextflow>=24.04
+  - orthofinder=2.5.5
+  - diamond
+  - pandas>=1.5
+  - numpy
